@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Muhammed Roshan P</h1>
 <h3 align="center">An Aspiring Data Scientist from India</h3>
 
-- 🌱 I’m currently learning **Data Science, Data analytics**
+- 🌱 I’m currently learning **Data Science & Analytics**
 
 - 📫 How to reach me **muhammedroshan1357@gmail.com**
 
