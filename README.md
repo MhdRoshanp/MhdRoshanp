@@ -1,6 +1,12 @@
 <h1 align="center">Hi 👋, I'm Muhammed Roshan P</h1>
 <h3 align="center">🚀 An Aspiring Data Scientist | Python Programmer | Machine Learning Enthusiast</h3>
 
+<div align="center">
+<p>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Data+Scientist;Python+Programmer;Turning+Data+Into+Insights;Always+Learning+New+Things" alt="Typing SVG"/>
+</p>
+</div>
+
 # 🌟 About Me
 
 - 🎓 BCA Graduate
