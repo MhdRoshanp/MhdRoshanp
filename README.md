@@ -6,14 +6,17 @@
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Data+Scientist;Python+Programmer;Turning+Data+Into+Insights;Always+Learning+New+Things" alt="Typing SVG"/>
 </p>
 </div>
-
+ <div align="center">
+    <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coder GIF" width="500">
+ </div>
+ 
 # 🌟 About Me
 
 - 🎓 BCA Graduate
   
 - 📚 Currently specializing in **Data Science & Analytics**
 
-- 📫 How to reach me **muhammedroshan1357@gmail.com**
+- 📫 Feel free to email me at **muhammedroshan1357@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
